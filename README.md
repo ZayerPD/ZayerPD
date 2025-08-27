@@ -1,6 +1,6 @@
 # 👨🏻‍💻 Anthony Pianaro Domingos 
  
- **`Analista de redes entrando no mundo do desenvolvimento`**
+ **`Analista de redes/Suporte focado em otimizar processos e resoluções dos problemas do cotidiano `**
 
 
 
